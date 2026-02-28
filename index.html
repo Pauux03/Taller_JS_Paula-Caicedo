@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel de Películas</title>
+  <style>
+    #status { text-align: center; margin: 10px 0; color: #555; }
+    #movie-container { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; flex-direction: column; align-content: space-around;}
+    .card {
+      background: white;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      padding: 15px;
+      width: 200px;
+    }
+    .card.watched {
+      background: #d4edda;
+      border-color: #28a745;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 16px; }
+    .card p { margin: 4px 0; font-size: 14px; }
+    .card button {
+      margin-top: 10px;
+      padding: 6px 10px;
+      cursor: pointer;
+      background: #ff5c5c;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      width: 100%;
+    }
+    .card button:disabled {
+      background: #6c757d;
+      cursor: default;
+    }
+    .check { color: green; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1 style="text-align: center;">Mi Panel de Películas</h1>
+  <p id="status">Cargando películas...</p>
+  <div id="movie-container"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
